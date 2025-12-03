@@ -4,7 +4,7 @@ In Sprint 17 I will learn to design, build and test pleasurable interfaces by pr
 
 The following three weeks i will perform individually three times creative coding spikes. 
 
-The purpose is to learn how i can design and create creative solutions for the interface using CSS and client-side JS. 
+The purpose is to learn how i can *design and create creative solutions* for the *interface* using **CSS** and **client-side JS**. 
 
 We’ll be working with programming spikes—small exploration tasks where you test ideas or answer technical questions instead of delivering a finished feature.
 
