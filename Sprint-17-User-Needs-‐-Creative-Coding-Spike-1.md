@@ -13,6 +13,7 @@ With this i got inspiration on how i wanted to do the **Creative Coding Spike**.
 
 ## Time Estimation
 If i have to make a time estimation, i think it would take me two days to figure out and research on: 
-- which <ins>**3D Javascript Library**<ins> i need,
-- what kind of <ins>**properties**<ins> or <ins>**methods i need**<ins>
-before i can continue building my 
+- which <ins>**Javascript Library**</ins> i need,
+- what kind of <ins>**properties**</ins> or <ins>**methods**</ins> i need 
+   
+before i can continue building my creative coding spike which might take a day, maybe two.
