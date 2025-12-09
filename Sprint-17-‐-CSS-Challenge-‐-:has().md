@@ -3,7 +3,9 @@
 
 > Side note: [Interop](https://wpt.fyi/interop-2025) is a website that shows what css selectors supports the browser.
 
-See my codepen: [`:has()` Challenge 1](https://codepen.io/Einanas/pen/QwNzzyK?editors=1100)
+## Challenge 1
+
+See my codepen **Challenge 1**: [`:has()` - vingers warmen](https://codepen.io/Einanas/pen/QwNzzyK?editors=1100)
 
 ### :has()
 Je kunt met has checken of de body een element heeft, bijvoorbeeld:
@@ -117,5 +119,21 @@ It doesn’t exist in your HTML — CSS makes it appear. You often use it to add
 - [`margin-block-end`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/margin-block-end)
 - [`:required`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:required)
 - [`:valid`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:valid)
-- [`::after`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::after)
+- [`::after`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::after). 
+<br>
+<br> 
+<br>
+<br>  
 
+## Challenge 2
+
+See my codepen **Challenge 2**: [`:has()` - settings](https://codepen.io/Einanas/pen/QwNzzyK?editors=1100)
+
+```css
+body:has( [value="dyslexie"]:checked ){
+  font-family: "Dyslexie";
+}
+```
+Wat je hier ziet is dat je de `body` oproept als eerst.   
+De `body` verandert alleen van `font` als de body het `value="Dyslexie"` attribuut bevat.   
+Zonder dat wordt de font overal niet aangepast.
